@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T11:35:05.607822+09:00",
+  "generated_at": "2026-12-01T15:35:19.618325+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
@@ -9,13 +9,13 @@
     "currency": "JPY",
     "position_count": 9,
     "initial_cash": 160000000.0,
-    "cash": 71260911.66,
-    "realized_pnl": 7996449.37,
-    "holding_value": 98096900.0,
-    "total_assets": 169357811.66,
-    "unrealized_pnl": 1361362.3,
-    "total_pnl": 9357811.66,
-    "total_return_pct": 5.85
+    "cash": 79811311.66,
+    "realized_pnl": 8124449.37,
+    "holding_value": 90221800.0,
+    "total_assets": 170033111.66,
+    "unrealized_pnl": 1908662.3,
+    "total_pnl": 10033111.66,
+    "total_return_pct": 6.27
   },
   "positions": [
     {
@@ -25,12 +25,12 @@
       "entered_at": "2026-10-29T09:27:19.902432+09:00",
       "entry_catalyst": "日清製粉グループ 第２四半期（中間期）連結決算、通期連結業績予想",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 11.77,
+      "unrealized_pct": 12.85,
       "qty": 2800.0,
       "avg_cost": 2136.0,
-      "last_price": 2387.5,
-      "market_value": 6685000.0,
-      "unrealized_pnl": 704200.0
+      "last_price": 2410.5,
+      "market_value": 6749400.0,
+      "unrealized_pnl": 768600.0
     },
     {
       "ticker": "JP.2001",
@@ -39,12 +39,12 @@
       "entered_at": "2026-11-09T09:22:07.613959+09:00",
       "entry_catalyst": "(株)ニップン　中間期の連結業績および通期連結業績予想",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 2.63,
+      "unrealized_pct": 3.7,
       "qty": 4000.0,
       "avg_cost": 2892.0,
-      "last_price": 2968.0,
-      "market_value": 11872000.0,
-      "unrealized_pnl": 304000.0
+      "last_price": 2999.0,
+      "market_value": 11996000.0,
+      "unrealized_pnl": 428000.0
     },
     {
       "ticker": "JP.9119",
@@ -53,12 +53,12 @@
       "entered_at": "2026-11-10T09:22:04.227951+09:00",
       "entry_catalyst": "飯野海運、通期業績予想を上方修正 ケミカルタンカー・ドライバルク船の堅調な市況が寄与",
       "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": -0.19,
+      "unrealized_pct": 0.5,
       "qty": 5500.0,
       "avg_cost": 1599.0,
-      "last_price": 1596.0,
-      "market_value": 8778000.0,
-      "unrealized_pnl": -16500.0
+      "last_price": 1607.0,
+      "market_value": 8838500.0,
+      "unrealized_pnl": 44000.0
     },
     {
       "ticker": "JP.8934",
@@ -67,12 +67,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 0.88,
+      "unrealized_pct": 1.4,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2302.0,
-      "market_value": 3222800.0,
-      "unrealized_pnl": 28000.0
+      "last_price": 2314.0,
+      "market_value": 3239600.0,
+      "unrealized_pnl": 44800.0
     },
     {
       "ticker": "JP.8016",
@@ -81,12 +81,12 @@
       "entered_at": "2026-11-18T09:27:21.095842+09:00",
       "entry_catalyst": "オンワードHDが福岡のセキミキ・グループを買収 ウィメンズアパレル「グレディブリリアン」など展開(WWDJAPAN.com)",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": -1.78,
+      "unrealized_pct": -1.02,
       "qty": 21700.0,
       "avg_cost": 787.0,
-      "last_price": 773.0,
-      "market_value": 16774100.0,
-      "unrealized_pnl": -303800.0
+      "last_price": 779.0,
+      "market_value": 16904300.0,
+      "unrealized_pnl": -173600.0
     },
     {
       "ticker": "JP.6908",
@@ -95,12 +95,12 @@
       "entered_at": "2026-11-19T09:27:16.806350+09:00",
       "entry_catalyst": "株式会社シティインデックスイレブンス代表取締役　福島啓修 が イリソ電子工業株式会社（JP.6908）の大量保有報告を提出 保有割合 6.63%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 0.54,
+      "unrealized_pct": 0.21,
       "qty": 3000.0,
       "avg_cost": 2719.25,
-      "last_price": 2734.0,
-      "market_value": 8202000.0,
-      "unrealized_pnl": 44262.3
+      "last_price": 2725.0,
+      "market_value": 8175000.0,
+      "unrealized_pnl": 17262.3
     },
     {
       "ticker": "JP.6855",
@@ -109,12 +109,12 @@
       "entered_at": "2026-11-30T09:27:04.760415+09:00",
       "entry_catalyst": "エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー（Ｅｆｆｉｓｓｉｍｏ　Ｃａｐｉｔａｌ　Ｍａｎａｇｅｍｅｎｔ　Ｐｔｅ　Ｌｔｄ） が 日本電子材料株式会社（JP.6855）の大量保有報告を提出 保有割合 22.48%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 5.43,
+      "unrealized_pct": 6.83,
       "qty": 1300.0,
       "avg_cost": 6440.0,
-      "last_price": 6790.0,
-      "market_value": 8827000.0,
-      "unrealized_pnl": 455000.0
+      "last_price": 6880.0,
+      "market_value": 8944000.0,
+      "unrealized_pnl": 572000.0
     },
     {
       "ticker": "JP.2810",
@@ -123,12 +123,12 @@
       "entered_at": "2026-12-01T09:28:25.714484+09:00",
       "entry_catalyst": "ハウス食Ｇ(2810) 連結子会社（株式会社壱番屋）に対する公開買付けに係る契約締結及び連結子会社の異動（予定）に関するお知らせ",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 0.87,
+      "unrealized_pct": 0.93,
       "qty": 3400.0,
       "avg_cost": 4925.0,
-      "last_price": 4968.0,
-      "market_value": 16891200.0,
-      "unrealized_pnl": 146200.0
+      "last_price": 4971.0,
+      "market_value": 16901400.0,
+      "unrealized_pnl": 156400.0
     },
     {
       "ticker": "JP.3415",
@@ -137,12 +137,12 @@
       "entered_at": "2026-12-01T09:29:24.761448+09:00",
       "entry_catalyst": "TOKYO BASEがビンテージ事業を手掛けるVCMを買収 買収額は約23億円(WWDJAPAN.com)",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 0.0,
-      "qty": 51200.0,
+      "unrealized_pct": 0.61,
+      "qty": 25600.0,
       "avg_cost": 329.0,
-      "last_price": 329.0,
-      "market_value": 16844800.0,
-      "unrealized_pnl": 0.0
+      "last_price": 331.0,
+      "market_value": 8473600.0,
+      "unrealized_pnl": 51200.0
     }
   ],
   "equity_curve": [
@@ -953,10 +953,10 @@
     },
     {
       "date": "2026-12-01",
-      "index": 102.3694,
-      "total_assets": 168990711.66,
-      "realized_pnl": 7996449.37,
-      "unrealized_pnl": 994262.3
+      "index": 103.1761,
+      "total_assets": 170322411.66,
+      "realized_pnl": 8124449.37,
+      "unrealized_pnl": 2197962.3
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1430,10 +1430,10 @@
         },
         {
           "date": "2026-12-01",
-          "index": 90.1745
+          "index": 90.2061
         }
       ],
-      "period_return_pct": -9.83,
+      "period_return_pct": -9.79,
       "filled_dates": []
     },
     {
@@ -1905,10 +1905,10 @@
         },
         {
           "date": "2026-12-01",
-          "index": 96.8515
+          "index": 96.9698
         }
       ],
-      "period_return_pct": -3.15,
+      "period_return_pct": -3.03,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
@@ -1917,11 +1917,11 @@
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 159.699,
+      "fx_rate_last": 159.894,
       "fx_rate_last_date": "2026-12-01"
     }
   ],
-  "invested_ratio_pct": 57.92,
+  "invested_ratio_pct": 53.06,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
@@ -1930,6 +1930,13 @@
     "range": "all"
   },
   "recent_trades": [
+    {
+      "time": "2026-12-01T13:28:39+09:00",
+      "ticker": "JP.3415",
+      "side": "SELL",
+      "qty": 25600.0,
+      "price": 334.0
+    },
     {
       "time": "2026-12-01T09:29:24+09:00",
       "ticker": "JP.3415",
@@ -1992,13 +1999,6 @@
       "side": "SELL",
       "qty": 4200.0,
       "price": 2017.0
-    },
-    {
-      "time": "2026-11-25T10:57:01+09:00",
-      "ticker": "JP.2612",
-      "side": "SELL",
-      "qty": 2100.0,
-      "price": 3105.0
     }
   ],
   "notes": []
