@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T15:35:04.373406+09:00",
+  "generated_at": "2026-12-03T11:35:02.198903+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
@@ -11,11 +11,11 @@
     "initial_cash": 160000000.0,
     "cash": 95203511.66,
     "realized_pnl": 8924749.37,
-    "holding_value": 75715250.0,
-    "total_assets": 170918761.66,
-    "unrealized_pnl": 1994012.3,
-    "total_pnl": 10918761.66,
-    "total_return_pct": 6.82
+    "holding_value": 76058750.0,
+    "total_assets": 171262261.66,
+    "unrealized_pnl": 2337512.3,
+    "total_pnl": 11262261.66,
+    "total_return_pct": 7.04
   },
   "positions": [
     {
@@ -25,12 +25,12 @@
       "entered_at": "2026-10-29T09:27:19.902432+09:00",
       "entry_catalyst": "日清製粉グループ 第２四半期（中間期）連結決算、通期連結業績予想",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 13.65,
+      "unrealized_pct": 13.79,
       "qty": 2800.0,
       "avg_cost": 2136.0,
-      "last_price": 2427.5,
-      "market_value": 6797000.0,
-      "unrealized_pnl": 816200.0
+      "last_price": 2430.5,
+      "market_value": 6805400.0,
+      "unrealized_pnl": 824600.0
     },
     {
       "ticker": "JP.2001",
@@ -53,12 +53,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 1.23,
+      "unrealized_pct": 1.67,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2310.0,
-      "market_value": 3234000.0,
-      "unrealized_pnl": 39200.0
+      "last_price": 2320.0,
+      "market_value": 3248000.0,
+      "unrealized_pnl": 53200.0
     },
     {
       "ticker": "JP.8016",
@@ -67,12 +67,12 @@
       "entered_at": "2026-11-18T09:27:21.095842+09:00",
       "entry_catalyst": "オンワードHDが福岡のセキミキ・グループを買収 ウィメンズアパレル「グレディブリリアン」など展開(WWDJAPAN.com)",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": -1.78,
+      "unrealized_pct": -1.91,
       "qty": 10800.0,
       "avg_cost": 787.0,
-      "last_price": 773.0,
-      "market_value": 8348400.0,
-      "unrealized_pnl": -151200.0
+      "last_price": 772.0,
+      "market_value": 8337600.0,
+      "unrealized_pnl": -162000.0
     },
     {
       "ticker": "JP.6908",
@@ -81,12 +81,12 @@
       "entered_at": "2026-11-19T09:27:16.806350+09:00",
       "entry_catalyst": "株式会社シティインデックスイレブンス代表取締役　福島啓修 が イリソ電子工業株式会社（JP.6908）の大量保有報告を提出 保有割合 6.63%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 1.61,
+      "unrealized_pct": 3.04,
       "qty": 3000.0,
       "avg_cost": 2719.25,
-      "last_price": 2763.0,
-      "market_value": 8289000.0,
-      "unrealized_pnl": 131262.3
+      "last_price": 2802.0,
+      "market_value": 8406000.0,
+      "unrealized_pnl": 248262.3
     },
     {
       "ticker": "JP.2810",
@@ -95,12 +95,12 @@
       "entered_at": "2026-12-01T09:28:25.714484+09:00",
       "entry_catalyst": "ハウス食Ｇ(2810) 連結子会社（株式会社壱番屋）に対する公開買付けに係る契約締結及び連結子会社の異動（予定）に関するお知らせ",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 0.67,
+      "unrealized_pct": 0.93,
       "qty": 3400.0,
       "avg_cost": 4925.0,
-      "last_price": 4958.0,
-      "market_value": 16857200.0,
-      "unrealized_pnl": 112200.0
+      "last_price": 4971.0,
+      "market_value": 16901400.0,
+      "unrealized_pnl": 156400.0
     },
     {
       "ticker": "JP.8570",
@@ -109,12 +109,12 @@
       "entered_at": "2026-12-02T09:28:28.922031+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が イオンフィナンシャルサービス株式会社（JP.8570）の大量保有報告を提出 保有割合 12.83%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": -0.25,
+      "unrealized_pct": -0.04,
       "qty": 5900.0,
       "avg_cost": 1415.0,
-      "last_price": 1411.5,
-      "market_value": 8327850.0,
-      "unrealized_pnl": -20650.0
+      "last_price": 1414.5,
+      "market_value": 8345550.0,
+      "unrealized_pnl": -2950.0
     },
     {
       "ticker": "JP.2593",
@@ -123,12 +123,12 @@
       "entered_at": "2026-12-02T09:28:59.684536+09:00",
       "entry_catalyst": "伊藤園、営業利益予想を200億円から220億円に上方修正 上期は売上横ばいで2割増益(ビジネス＋IT)",
       "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": 5.3,
+      "unrealized_pct": 6.66,
       "qty": 3400.0,
       "avg_cost": 3302.0,
-      "last_price": 3477.0,
-      "market_value": 11821800.0,
-      "unrealized_pnl": 595000.0
+      "last_price": 3522.0,
+      "market_value": 11974800.0,
+      "unrealized_pnl": 748000.0
     }
   ],
   "equity_curve": [
@@ -946,10 +946,17 @@
     },
     {
       "date": "2026-12-02",
-      "index": 103.5803,
-      "total_assets": 170989561.66,
+      "index": 103.7062,
+      "total_assets": 171197411.66,
       "realized_pnl": 8924749.37,
-      "unrealized_pnl": 2064812.3
+      "unrealized_pnl": 2272662.3
+    },
+    {
+      "date": "2026-12-03",
+      "index": 103.7485,
+      "total_assets": 171267261.66,
+      "realized_pnl": 8924749.37,
+      "unrealized_pnl": 2342512.3
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1427,10 +1434,14 @@
         },
         {
           "date": "2026-12-02",
-          "index": 90.5213
+          "index": 90.5854
+        },
+        {
+          "date": "2026-12-03",
+          "index": 91.6841
         }
       ],
-      "period_return_pct": -9.48,
+      "period_return_pct": -8.32,
       "filled_dates": []
     },
     {
@@ -1906,23 +1917,27 @@
         },
         {
           "date": "2026-12-02",
-          "index": 98.3156
+          "index": 98.2148
+        },
+        {
+          "date": "2026-12-03",
+          "index": 98.2655
         }
       ],
-      "period_return_pct": -1.68,
+      "period_return_pct": -1.73,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
         "2026-11-26",
-        "2026-12-02"
+        "2026-12-03"
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 160.811,
-      "fx_rate_last_date": "2026-12-02"
+      "fx_rate_last": 160.793,
+      "fx_rate_last_date": "2026-12-03"
     }
   ],
-  "invested_ratio_pct": 44.3,
+  "invested_ratio_pct": 44.41,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
