@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T15:35:02.933986+09:00",
+  "generated_at": "2026-12-09T11:35:04.330352+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
   "valuation_available": true,
   "summary": {
     "currency": "JPY",
-    "position_count": 7,
+    "position_count": 5,
     "initial_cash": 160000000.0,
-    "cash": 110339011.66,
-    "realized_pnl": 7332149.37,
-    "holding_value": 59097500.0,
-    "total_assets": 169436511.66,
-    "unrealized_pnl": 2104362.3,
-    "total_pnl": 9436511.66,
-    "total_return_pct": 5.9
+    "cash": 120804211.66,
+    "realized_pnl": 9033249.37,
+    "holding_value": 48940700.0,
+    "total_assets": 169744911.66,
+    "unrealized_pnl": 711662.3,
+    "total_pnl": 9744911.66,
+    "total_return_pct": 6.09
   },
   "positions": [
-    {
-      "ticker": "JP.2002",
-      "company_name": "日清製粉グループ本社",
-      "sector": "Consumer Defensive",
-      "entered_at": "2026-10-29T09:27:19.902432+09:00",
-      "entry_catalyst": "日清製粉グループ 第２四半期（中間期）連結決算、通期連結業績予想",
-      "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 12.22,
-      "qty": 2800.0,
-      "avg_cost": 2136.0,
-      "last_price": 2397.0,
-      "market_value": 6711600.0,
-      "unrealized_pnl": 730800.0
-    },
     {
       "ticker": "JP.2001",
       "company_name": "ニップン",
@@ -39,12 +25,12 @@
       "entered_at": "2026-11-09T09:22:07.613959+09:00",
       "entry_catalyst": "(株)ニップン　中間期の連結業績および通期連結業績予想",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 3.25,
+      "unrealized_pct": 5.29,
       "qty": 4000.0,
       "avg_cost": 2892.0,
-      "last_price": 2986.0,
-      "market_value": 11944000.0,
-      "unrealized_pnl": 376000.0
+      "last_price": 3045.0,
+      "market_value": 12180000.0,
+      "unrealized_pnl": 612000.0
     },
     {
       "ticker": "JP.8934",
@@ -53,12 +39,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 1.36,
+      "unrealized_pct": 1.88,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2313.0,
-      "market_value": 3238200.0,
-      "unrealized_pnl": 43400.0
+      "last_price": 2325.0,
+      "market_value": 3255000.0,
+      "unrealized_pnl": 60200.0
     },
     {
       "ticker": "JP.6908",
@@ -67,12 +53,12 @@
       "entered_at": "2026-11-19T09:27:16.806350+09:00",
       "entry_catalyst": "株式会社シティインデックスイレブンス代表取締役　福島啓修 が イリソ電子工業株式会社（JP.6908）の大量保有報告を提出 保有割合 6.63%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 1.39,
+      "unrealized_pct": 2.12,
       "qty": 3000.0,
       "avg_cost": 2719.25,
-      "last_price": 2757.0,
-      "market_value": 8271000.0,
-      "unrealized_pnl": 113262.3
+      "last_price": 2777.0,
+      "market_value": 8331000.0,
+      "unrealized_pnl": 173262.3
     },
     {
       "ticker": "JP.2810",
@@ -81,40 +67,26 @@
       "entered_at": "2026-12-01T09:28:25.714484+09:00",
       "entry_catalyst": "ハウス食Ｇ(2810) 連結子会社（株式会社壱番屋）に対する公開買付けに係る契約締結及び連結子会社の異動（予定）に関するお知らせ",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": -1.28,
+      "unrealized_pct": -0.2,
       "qty": 1700.0,
       "avg_cost": 4925.0,
-      "last_price": 4862.0,
-      "market_value": 8265400.0,
-      "unrealized_pnl": -107100.0
+      "last_price": 4915.0,
+      "market_value": 8355500.0,
+      "unrealized_pnl": -17000.0
     },
     {
-      "ticker": "JP.2593",
-      "company_name": "伊藤園",
-      "sector": "Consumer Defensive",
-      "entered_at": "2026-12-02T09:28:59.684536+09:00",
-      "entry_catalyst": "伊藤園、営業利益予想を200億円から220億円に上方修正 上期は売上横ばいで2割増益(ビジネス＋IT)",
-      "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": 7.18,
-      "qty": 3400.0,
-      "avg_cost": 3302.0,
-      "last_price": 3539.0,
-      "market_value": 12032600.0,
-      "unrealized_pnl": 805800.0
-    },
-    {
-      "ticker": "JP.9416",
-      "company_name": "ビジョン",
-      "sector": "Communication Services",
-      "entered_at": "2026-12-07T09:21:15.196271+09:00",
-      "entry_catalyst": "アセット・バリュー・インベスターズ・リミテッド が 株式会社ビジョン（JP.9416）の大量保有報告を提出 保有割合 5.13%",
-      "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 1.67,
-      "qty": 7900.0,
-      "avg_cost": 1075.0,
-      "last_price": 1093.0,
-      "market_value": 8634700.0,
-      "unrealized_pnl": 142200.0
+      "ticker": "JP.4765",
+      "company_name": "SBIグローバルアセットマネジメント",
+      "sector": "Financial Services",
+      "entered_at": "2026-12-09T09:26:44.661174+09:00",
+      "entry_catalyst": "ＳＢＩインシュアランスグループ株式会社との吸収合併に伴う子会社の異動、親会社、その他の関係会社及び主要株主の異動に関するお知らせ",
+      "hold_rationale": "official filing: tdnet",
+      "unrealized_pct": -0.69,
+      "qty": 29200.0,
+      "avg_cost": 580.0,
+      "last_price": 576.0,
+      "market_value": 16819200.0,
+      "unrealized_pnl": -116800.0
     }
   ],
   "equity_curve": [
@@ -960,10 +932,17 @@
     },
     {
       "date": "2026-12-08",
-      "index": 102.633,
-      "total_assets": 169425911.66,
+      "index": 102.7186,
+      "total_assets": 169567211.66,
       "realized_pnl": 7332149.37,
-      "unrealized_pnl": 2093762.3
+      "unrealized_pnl": 2235062.3
+    },
+    {
+      "date": "2026-12-09",
+      "index": 102.816,
+      "total_assets": 169728011.66,
+      "realized_pnl": 9033249.37,
+      "unrealized_pnl": 694762.3
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1457,10 +1436,14 @@
         },
         {
           "date": "2026-12-08",
-          "index": 89.6352
+          "index": 89.6585
+        },
+        {
+          "date": "2026-12-09",
+          "index": 88.8498
         }
       ],
-      "period_return_pct": -10.36,
+      "period_return_pct": -11.15,
       "filled_dates": []
     },
     {
@@ -1952,23 +1935,27 @@
         },
         {
           "date": "2026-12-08",
-          "index": 95.6971
+          "index": 96.075
+        },
+        {
+          "date": "2026-12-09",
+          "index": 96.428
         }
       ],
-      "period_return_pct": -4.3,
+      "period_return_pct": -3.57,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
         "2026-11-26",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 160.465,
-      "fx_rate_last_date": "2026-12-08"
+      "fx_rate_last": 160.921,
+      "fx_rate_last_date": "2026-12-09"
     }
   ],
-  "invested_ratio_pct": 34.88,
+  "invested_ratio_pct": 28.83,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
@@ -1977,6 +1964,34 @@
     "range": "all"
   },
   "recent_trades": [
+    {
+      "time": "2026-12-09T10:54:30+09:00",
+      "ticker": "JP.9416",
+      "side": "SELL",
+      "qty": 7900.0,
+      "price": 1092.0
+    },
+    {
+      "time": "2026-12-09T09:26:44+09:00",
+      "ticker": "JP.4765",
+      "side": "BUY",
+      "qty": 29200.0,
+      "price": 580.0
+    },
+    {
+      "time": "2026-12-09T09:17:54+09:00",
+      "ticker": "JP.2002",
+      "side": "SELL",
+      "qty": 2800.0,
+      "price": 2400.5
+    },
+    {
+      "time": "2026-12-09T09:17:52+09:00",
+      "ticker": "JP.2593",
+      "side": "SELL",
+      "qty": 3400.0,
+      "price": 3545.0
+    },
     {
       "time": "2026-12-08T12:58:43+09:00",
       "ticker": "JP.3371",
@@ -2018,34 +2033,6 @@
       "side": "SELL",
       "qty": 1900.0,
       "price": 4404.0
-    },
-    {
-      "time": "2026-12-07T09:24:27+09:00",
-      "ticker": "JP.9416",
-      "side": "SELL",
-      "qty": 7900.0,
-      "price": 1074.0
-    },
-    {
-      "time": "2026-12-07T09:21:56+09:00",
-      "ticker": "JP.2353",
-      "side": "BUY",
-      "qty": 65600.0,
-      "price": 260.0
-    },
-    {
-      "time": "2026-12-07T09:21:36+09:00",
-      "ticker": "JP.9069",
-      "side": "BUY",
-      "qty": 7500.0,
-      "price": 2273.5
-    },
-    {
-      "time": "2026-12-07T09:21:15+09:00",
-      "ticker": "JP.9416",
-      "side": "BUY",
-      "qty": 15800.0,
-      "price": 1075.0
     }
   ],
   "notes": []
