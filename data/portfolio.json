@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:35:34.653323+09:00",
+  "generated_at": "2026-12-14T15:35:15.304589+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
   "valuation_available": true,
   "summary": {
     "currency": "JPY",
-    "position_count": 8,
+    "position_count": 7,
     "initial_cash": 160000000.0,
-    "cash": 69752811.66,
-    "realized_pnl": 8365811.66,
-    "holding_value": 99264100.0,
-    "total_assets": 169016911.66,
-    "unrealized_pnl": 651100.0,
-    "total_pnl": 9016911.66,
-    "total_return_pct": 5.64
+    "cash": 84680811.66,
+    "realized_pnl": 6493811.66,
+    "holding_value": 82756200.0,
+    "total_assets": 167437011.66,
+    "unrealized_pnl": 943200.0,
+    "total_pnl": 7437011.66,
+    "total_return_pct": 4.65
   },
   "positions": [
     {
@@ -39,12 +39,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 3.81,
+      "unrealized_pct": 3.07,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2369.0,
-      "market_value": 3316600.0,
-      "unrealized_pnl": 121800.0
+      "last_price": 2352.0,
+      "market_value": 3292800.0,
+      "unrealized_pnl": 98000.0
     },
     {
       "ticker": "JP.5032",
@@ -53,12 +53,12 @@
       "entered_at": "2026-12-11T09:25:33.598373+09:00",
       "entry_catalyst": "ANYCOLOR、VTuberのライブや関連グッズが好調、2Q売上高・営業利益が想定超え 通期予想を上方修正",
       "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": 0.88,
+      "unrealized_pct": -0.15,
       "qty": 4900.0,
       "avg_cost": 3415.0,
-      "last_price": 3445.0,
-      "market_value": 16880500.0,
-      "unrealized_pnl": 147000.0
+      "last_price": 3410.0,
+      "market_value": 16709000.0,
+      "unrealized_pnl": -24500.0
     },
     {
       "ticker": "JP.1939",
@@ -67,12 +67,12 @@
       "entered_at": "2026-12-11T09:26:40.755865+09:00",
       "entry_catalyst": "四電工 Research Memo（6）：2027年3月期通期は上方修正して大幅増収増益予想",
       "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": -1.37,
+      "unrealized_pct": -0.31,
       "qty": 6600.0,
       "avg_cost": 2552.0,
-      "last_price": 2517.0,
-      "market_value": 16612200.0,
-      "unrealized_pnl": -231000.0
+      "last_price": 2544.0,
+      "market_value": 16790400.0,
+      "unrealized_pnl": -52800.0
     },
     {
       "ticker": "JP.5076",
@@ -81,12 +81,12 @@
       "entered_at": "2026-12-11T09:26:47.808293+09:00",
       "entry_catalyst": "インフロニア・ホールディングス株式会社の子会社（前田道路株式会社）によるスバル興業株式会社（証券コード9632）に対する公開買付けの開始に関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 1.7,
+      "unrealized_pct": 1.37,
       "qty": 3600.0,
       "avg_cost": 2292.0,
-      "last_price": 2331.0,
-      "market_value": 8391600.0,
-      "unrealized_pnl": 140400.0
+      "last_price": 2323.5,
+      "market_value": 8364600.0,
+      "unrealized_pnl": 113400.0
     },
     {
       "ticker": "JP.2229",
@@ -95,12 +95,12 @@
       "entered_at": "2026-12-11T09:26:53.000595+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が カルビー株式会社（JP.2229）の大量保有報告を提出 保有割合 9.22%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 0.73,
+      "unrealized_pct": 0.38,
       "qty": 4900.0,
       "avg_cost": 3434.0,
-      "last_price": 3459.0,
-      "market_value": 16949100.0,
-      "unrealized_pnl": 122500.0
+      "last_price": 3447.0,
+      "market_value": 16890300.0,
+      "unrealized_pnl": 63700.0
     },
     {
       "ticker": "JP.5602",
@@ -109,26 +109,12 @@
       "entered_at": "2026-12-11T09:27:04.820180+09:00",
       "entry_catalyst": "栗本鐵工所、ライフライン事業が牽引し上期営業増益 水道インフラの更新・耐震化需要に対応",
       "hold_rationale": "fundamental catalyst: earnings",
-      "unrealized_pct": 1.12,
+      "unrealized_pct": 1.83,
       "qty": 5900.0,
       "avg_cost": 1423.0,
-      "last_price": 1439.0,
-      "market_value": 8490100.0,
-      "unrealized_pnl": 94400.0
-    },
-    {
-      "ticker": "JP.4972",
-      "company_name": "綜研化学",
-      "sector": "Basic Materials",
-      "entered_at": "2026-12-14T09:22:07.419061+09:00",
-      "entry_catalyst": "綜研化学、上期は価格改定やコスト削減で前期比増収増益、通期は過去最高益の見通し、配当予想は135円へ大幅増配",
-      "hold_rationale": "fundamental catalyst: earnings",
-      "unrealized_pct": -2.0,
-      "qty": 2400.0,
-      "avg_cost": 7000.0,
-      "last_price": 6860.0,
-      "market_value": 16464000.0,
-      "unrealized_pnl": -336000.0
+      "last_price": 1449.0,
+      "market_value": 8549100.0,
+      "unrealized_pnl": 153400.0
     }
   ],
   "equity_curve": [
@@ -1002,10 +988,10 @@
     },
     {
       "date": "2026-12-14",
-      "index": 102.4175,
-      "total_assets": 169070011.66,
-      "realized_pnl": 8365811.66,
-      "unrealized_pnl": 704200.0
+      "index": 101.4834,
+      "total_assets": 167528011.66,
+      "realized_pnl": 6493811.66,
+      "unrealized_pnl": 1034200.0
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1515,10 +1501,10 @@
         },
         {
           "date": "2026-12-14",
-          "index": 87.7564
+          "index": 87.6105
         }
       ],
-      "period_return_pct": -12.24,
+      "period_return_pct": -12.39,
       "filled_dates": []
     },
     {
@@ -2026,10 +2012,10 @@
         },
         {
           "date": "2026-12-14",
-          "index": 94.1643
+          "index": 94.2682
         }
       ],
-      "period_return_pct": -5.84,
+      "period_return_pct": -5.73,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
@@ -2038,11 +2024,11 @@
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 161.389,
+      "fx_rate_last": 161.567,
       "fx_rate_last_date": "2026-12-14"
     }
   ],
-  "invested_ratio_pct": 58.73,
+  "invested_ratio_pct": 49.43,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
@@ -2051,6 +2037,13 @@
     "range": "all"
   },
   "recent_trades": [
+    {
+      "time": "2026-12-14T14:31:01+09:00",
+      "ticker": "JP.4972",
+      "side": "SELL",
+      "qty": 2400.0,
+      "price": 6220.0
+    },
     {
       "time": "2026-12-14T09:53:04+09:00",
       "ticker": "JP.5889",
@@ -2113,13 +2106,6 @@
       "side": "BUY",
       "qty": 5100.0,
       "price": 3306.0
-    },
-    {
-      "time": "2026-12-11T09:27:18+09:00",
-      "ticker": "JP.5076",
-      "side": "SELL",
-      "qty": 3700.0,
-      "price": 2292.0
     }
   ],
   "notes": []
