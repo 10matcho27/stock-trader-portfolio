@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:35:15.304589+09:00",
+  "generated_at": "2026-12-15T11:35:08.452214+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
   "valuation_available": true,
   "summary": {
     "currency": "JPY",
-    "position_count": 7,
+    "position_count": 8,
     "initial_cash": 160000000.0,
-    "cash": 84680811.66,
+    "cash": 67969611.66,
     "realized_pnl": 6493811.66,
-    "holding_value": 82756200.0,
-    "total_assets": 167437011.66,
-    "unrealized_pnl": 943200.0,
-    "total_pnl": 7437011.66,
-    "total_return_pct": 4.65
+    "holding_value": 99096500.0,
+    "total_assets": 167066111.66,
+    "unrealized_pnl": 572300.0,
+    "total_pnl": 7066111.66,
+    "total_return_pct": 4.42
   },
   "positions": [
     {
@@ -25,12 +25,12 @@
       "entered_at": "2026-11-09T09:22:07.613959+09:00",
       "entry_catalyst": "(株)ニップン　中間期の連結業績および通期連結業績予想",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 5.12,
+      "unrealized_pct": 5.64,
       "qty": 4000.0,
       "avg_cost": 2892.0,
-      "last_price": 3040.0,
-      "market_value": 12160000.0,
-      "unrealized_pnl": 592000.0
+      "last_price": 3055.0,
+      "market_value": 12220000.0,
+      "unrealized_pnl": 652000.0
     },
     {
       "ticker": "JP.8934",
@@ -39,12 +39,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 3.07,
+      "unrealized_pct": 2.8,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2352.0,
-      "market_value": 3292800.0,
-      "unrealized_pnl": 98000.0
+      "last_price": 2346.0,
+      "market_value": 3284400.0,
+      "unrealized_pnl": 89600.0
     },
     {
       "ticker": "JP.5032",
@@ -53,12 +53,12 @@
       "entered_at": "2026-12-11T09:25:33.598373+09:00",
       "entry_catalyst": "ANYCOLOR、VTuberのライブや関連グッズが好調、2Q売上高・営業利益が想定超え 通期予想を上方修正",
       "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": -0.15,
+      "unrealized_pct": 0.29,
       "qty": 4900.0,
       "avg_cost": 3415.0,
-      "last_price": 3410.0,
-      "market_value": 16709000.0,
-      "unrealized_pnl": -24500.0
+      "last_price": 3425.0,
+      "market_value": 16782500.0,
+      "unrealized_pnl": 49000.0
     },
     {
       "ticker": "JP.1939",
@@ -81,12 +81,12 @@
       "entered_at": "2026-12-11T09:26:47.808293+09:00",
       "entry_catalyst": "インフロニア・ホールディングス株式会社の子会社（前田道路株式会社）によるスバル興業株式会社（証券コード9632）に対する公開買付けの開始に関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 1.37,
+      "unrealized_pct": -0.81,
       "qty": 3600.0,
       "avg_cost": 2292.0,
-      "last_price": 2323.5,
-      "market_value": 8364600.0,
-      "unrealized_pnl": 113400.0
+      "last_price": 2273.5,
+      "market_value": 8184600.0,
+      "unrealized_pnl": -66600.0
     },
     {
       "ticker": "JP.2229",
@@ -95,12 +95,12 @@
       "entered_at": "2026-12-11T09:26:53.000595+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が カルビー株式会社（JP.2229）の大量保有報告を提出 保有割合 9.22%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 0.38,
+      "unrealized_pct": 1.22,
       "qty": 4900.0,
       "avg_cost": 3434.0,
-      "last_price": 3447.0,
-      "market_value": 16890300.0,
-      "unrealized_pnl": 63700.0
+      "last_price": 3476.0,
+      "market_value": 17032400.0,
+      "unrealized_pnl": 205800.0
     },
     {
       "ticker": "JP.5602",
@@ -109,12 +109,26 @@
       "entered_at": "2026-12-11T09:27:04.820180+09:00",
       "entry_catalyst": "栗本鐵工所、ライフライン事業が牽引し上期営業増益 水道インフラの更新・耐震化需要に対応",
       "hold_rationale": "fundamental catalyst: earnings",
-      "unrealized_pct": 1.83,
+      "unrealized_pct": 0.77,
       "qty": 5900.0,
       "avg_cost": 1423.0,
-      "last_price": 1449.0,
-      "market_value": 8549100.0,
-      "unrealized_pnl": 153400.0
+      "last_price": 1434.0,
+      "market_value": 8460600.0,
+      "unrealized_pnl": 64900.0
+    },
+    {
+      "ticker": "JP.8070",
+      "company_name": "東京産業",
+      "sector": "Industrials",
+      "entered_at": "2026-12-15T09:27:31.137700+09:00",
+      "entry_catalyst": "西華産業株式会社 が 東京産業株式会社（JP.8070）の大量保有報告を提出 保有割合 19.26%",
+      "hold_rationale": "official filing: edinet",
+      "unrealized_pct": -2.21,
+      "qty": 13200.0,
+      "avg_cost": 1266.0,
+      "last_price": 1238.0,
+      "market_value": 16341600.0,
+      "unrealized_pnl": -369600.0
     }
   ],
   "equity_curve": [
@@ -988,10 +1002,17 @@
     },
     {
       "date": "2026-12-14",
-      "index": 101.4834,
-      "total_assets": 167528011.66,
+      "index": 101.4371,
+      "total_assets": 167451711.66,
       "realized_pnl": 6493811.66,
-      "unrealized_pnl": 1034200.0
+      "unrealized_pnl": 957900.0
+    },
+    {
+      "date": "2026-12-15",
+      "index": 101.1559,
+      "total_assets": 166987411.66,
+      "realized_pnl": 6493811.66,
+      "unrealized_pnl": 493600.0
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1501,10 +1522,14 @@
         },
         {
           "date": "2026-12-14",
-          "index": 87.6105
+          "index": 87.6733
+        },
+        {
+          "date": "2026-12-15",
+          "index": 86.9276
         }
       ],
-      "period_return_pct": -12.39,
+      "period_return_pct": -13.07,
       "filled_dates": []
     },
     {
@@ -2012,23 +2037,27 @@
         },
         {
           "date": "2026-12-14",
-          "index": 94.2682
+          "index": 93.0892
+        },
+        {
+          "date": "2026-12-15",
+          "index": 93.3245
         }
       ],
-      "period_return_pct": -5.73,
+      "period_return_pct": -6.68,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
         "2026-11-26",
-        "2026-12-14"
+        "2026-12-15"
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 161.567,
-      "fx_rate_last_date": "2026-12-14"
+      "fx_rate_last": 161.818,
+      "fx_rate_last_date": "2026-12-15"
     }
   ],
-  "invested_ratio_pct": 49.43,
+  "invested_ratio_pct": 59.32,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
@@ -2037,6 +2066,13 @@
     "range": "all"
   },
   "recent_trades": [
+    {
+      "time": "2026-12-15T09:27:31+09:00",
+      "ticker": "JP.8070",
+      "side": "BUY",
+      "qty": 13200.0,
+      "price": 1266.0
+    },
     {
       "time": "2026-12-14T14:31:01+09:00",
       "ticker": "JP.4972",
@@ -2099,13 +2135,6 @@
       "side": "SELL",
       "qty": 1700.0,
       "price": 4635.0
-    },
-    {
-      "time": "2026-12-11T09:27:22+09:00",
-      "ticker": "JP.4208",
-      "side": "BUY",
-      "qty": 5100.0,
-      "price": 3306.0
     }
   ],
   "notes": []
