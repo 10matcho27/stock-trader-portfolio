@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T11:35:02.871223+09:00",
+  "generated_at": "2026-12-17T15:35:18.503597+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
@@ -11,11 +11,11 @@
     "initial_cash": 160000000.0,
     "cash": 26669611.66,
     "realized_pnl": 5807111.66,
-    "holding_value": 141095100.0,
-    "total_assets": 167764711.66,
-    "unrealized_pnl": 1957600.0,
-    "total_pnl": 7764711.66,
-    "total_return_pct": 4.85
+    "holding_value": 140643250.0,
+    "total_assets": 167312861.66,
+    "unrealized_pnl": 1505750.0,
+    "total_pnl": 7312861.66,
+    "total_return_pct": 4.57
   },
   "positions": [
     {
@@ -25,12 +25,12 @@
       "entered_at": "2026-11-09T09:22:07.613959+09:00",
       "entry_catalyst": "(株)ニップン　中間期の連結業績および通期連結業績予想",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 3.53,
+      "unrealized_pct": 2.32,
       "qty": 4000.0,
       "avg_cost": 2892.0,
-      "last_price": 2994.0,
-      "market_value": 11976000.0,
-      "unrealized_pnl": 408000.0
+      "last_price": 2959.0,
+      "market_value": 11836000.0,
+      "unrealized_pnl": 268000.0
     },
     {
       "ticker": "JP.8934",
@@ -39,12 +39,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 0.57,
+      "unrealized_pct": 0.13,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2295.0,
-      "market_value": 3213000.0,
-      "unrealized_pnl": 18200.0
+      "last_price": 2285.0,
+      "market_value": 3199000.0,
+      "unrealized_pnl": 4200.0
     },
     {
       "ticker": "JP.1939",
@@ -53,12 +53,12 @@
       "entered_at": "2026-12-11T09:26:40.755865+09:00",
       "entry_catalyst": "四電工 Research Memo（6）：2027年3月期通期は上方修正して大幅増収増益予想",
       "hold_rationale": "fundamental catalyst: guidance",
-      "unrealized_pct": -0.24,
+      "unrealized_pct": -0.35,
       "qty": 6600.0,
       "avg_cost": 2552.0,
-      "last_price": 2546.0,
-      "market_value": 16803600.0,
-      "unrealized_pnl": -39600.0
+      "last_price": 2543.0,
+      "market_value": 16783800.0,
+      "unrealized_pnl": -59400.0
     },
     {
       "ticker": "JP.5076",
@@ -67,12 +67,12 @@
       "entered_at": "2026-12-11T09:26:47.808293+09:00",
       "entry_catalyst": "インフロニア・ホールディングス株式会社の子会社（前田道路株式会社）によるスバル興業株式会社（証券コード9632）に対する公開買付けの開始に関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 0.74,
+      "unrealized_pct": 0.44,
       "qty": 3600.0,
       "avg_cost": 2292.0,
-      "last_price": 2309.0,
-      "market_value": 8312400.0,
-      "unrealized_pnl": 61200.0
+      "last_price": 2302.0,
+      "market_value": 8287200.0,
+      "unrealized_pnl": 36000.0
     },
     {
       "ticker": "JP.2229",
@@ -81,12 +81,12 @@
       "entered_at": "2026-12-11T09:26:53.000595+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が カルビー株式会社（JP.2229）の大量保有報告を提出 保有割合 9.22%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": -1.57,
+      "unrealized_pct": -1.98,
       "qty": 4900.0,
       "avg_cost": 3434.0,
-      "last_price": 3380.0,
-      "market_value": 16562000.0,
-      "unrealized_pnl": -264600.0
+      "last_price": 3366.0,
+      "market_value": 16493400.0,
+      "unrealized_pnl": -333200.0
     },
     {
       "ticker": "JP.5602",
@@ -95,12 +95,12 @@
       "entered_at": "2026-12-11T09:27:04.820180+09:00",
       "entry_catalyst": "栗本鐵工所、ライフライン事業が牽引し上期営業増益 水道インフラの更新・耐震化需要に対応",
       "hold_rationale": "fundamental catalyst: earnings",
-      "unrealized_pct": 1.05,
+      "unrealized_pct": 0.56,
       "qty": 5900.0,
       "avg_cost": 1423.0,
-      "last_price": 1438.0,
-      "market_value": 8484200.0,
-      "unrealized_pnl": 88500.0
+      "last_price": 1431.0,
+      "market_value": 8442900.0,
+      "unrealized_pnl": 47200.0
     },
     {
       "ticker": "JP.8070",
@@ -109,12 +109,12 @@
       "entered_at": "2026-12-15T09:27:31.137700+09:00",
       "entry_catalyst": "西華産業株式会社 が 東京産業株式会社（JP.8070）の大量保有報告を提出 保有割合 19.26%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 0.08,
+      "unrealized_pct": 1.11,
       "qty": 13200.0,
       "avg_cost": 1266.0,
-      "last_price": 1267.0,
-      "market_value": 16724400.0,
-      "unrealized_pnl": 13200.0
+      "last_price": 1280.0,
+      "market_value": 16896000.0,
+      "unrealized_pnl": 184800.0
     },
     {
       "ticker": "JP.256A",
@@ -123,12 +123,12 @@
       "entered_at": "2026-12-16T09:27:21.787831+09:00",
       "entry_catalyst": "アセット・バリュー・インベスターズ・リミテッド が 飛島ホールディングス株式会社（JP.256A）の大量保有報告を提出 保有割合 7.36%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 1.62,
+      "unrealized_pct": 1.08,
       "qty": 6400.0,
       "avg_cost": 2586.0,
-      "last_price": 2628.0,
-      "market_value": 16819200.0,
-      "unrealized_pnl": 268800.0
+      "last_price": 2614.0,
+      "market_value": 16729600.0,
+      "unrealized_pnl": 179200.0
     },
     {
       "ticker": "JP.4258",
@@ -137,12 +137,12 @@
       "entered_at": "2026-12-16T09:28:08.912237+09:00",
       "entry_catalyst": "公開買付けへの応募及び特別利益の計上見込みに関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 7.4,
+      "unrealized_pct": 6.27,
       "qty": 2000.0,
       "avg_cost": 7970.0,
-      "last_price": 8560.0,
-      "market_value": 17120000.0,
-      "unrealized_pnl": 1180000.0
+      "last_price": 8470.0,
+      "market_value": 16940000.0,
+      "unrealized_pnl": 1000000.0
     },
     {
       "ticker": "JP.7912",
@@ -151,12 +151,12 @@
       "entered_at": "2026-12-16T09:28:17.678797+09:00",
       "entry_catalyst": "大日印(7912) 連結子会社（株式会社インテリジェント ウェイブ）株式に対する公開買付けに係る契約締結及び特別利益の計上（見込み）について",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 3.34,
+      "unrealized_pct": 3.01,
       "qty": 3200.0,
       "avg_cost": 2558.0,
-      "last_price": 2643.5,
-      "market_value": 8459200.0,
-      "unrealized_pnl": 273600.0
+      "last_price": 2635.0,
+      "market_value": 8432000.0,
+      "unrealized_pnl": 246400.0
     },
     {
       "ticker": "JP.2871",
@@ -165,12 +165,12 @@
       "entered_at": "2026-12-17T09:27:16.998043+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が 株式会社ニチレイ（JP.2871）の大量保有報告を提出 保有割合 9.41%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": -0.3,
+      "unrealized_pct": -0.4,
       "qty": 7100.0,
       "avg_cost": 2348.0,
-      "last_price": 2341.0,
-      "market_value": 16621100.0,
-      "unrealized_pnl": -49700.0
+      "last_price": 2338.5,
+      "market_value": 16603350.0,
+      "unrealized_pnl": -67450.0
     }
   ],
   "equity_curve": [
@@ -1065,10 +1065,10 @@
     },
     {
       "date": "2026-12-17",
-      "index": 101.5245,
-      "total_assets": 167595961.66,
+      "index": 101.4726,
+      "total_assets": 167510261.66,
       "realized_pnl": 5807111.66,
-      "unrealized_pnl": 1788850.0
+      "unrealized_pnl": 1703150.0
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1590,10 +1590,10 @@
         },
         {
           "date": "2026-12-17",
-          "index": 88.8963
+          "index": 89.1202
         }
       ],
-      "period_return_pct": -11.1,
+      "period_return_pct": -10.88,
       "filled_dates": []
     },
     {
@@ -2113,10 +2113,10 @@
         },
         {
           "date": "2026-12-17",
-          "index": 93.3575
+          "index": 93.3425
         }
       ],
-      "period_return_pct": -6.64,
+      "period_return_pct": -6.66,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
@@ -2125,11 +2125,11 @@
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 162.119,
+      "fx_rate_last": 162.093,
       "fx_rate_last_date": "2026-12-17"
     }
   ],
-  "invested_ratio_pct": 84.1,
+  "invested_ratio_pct": 84.06,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
