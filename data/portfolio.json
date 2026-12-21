@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T15:35:02.499964+09:00",
+  "generated_at": "2026-12-21T11:35:02.095596+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
   "valuation_available": true,
   "summary": {
     "currency": "JPY",
-    "position_count": 8,
+    "position_count": 11,
     "initial_cash": 160000000.0,
-    "cash": 66427611.66,
-    "realized_pnl": 6200211.66,
-    "holding_value": 101220450.0,
-    "total_assets": 167648061.66,
-    "unrealized_pnl": 1447850.0,
-    "total_pnl": 7648061.66,
-    "total_return_pct": 4.78
+    "cash": 46623011.66,
+    "realized_pnl": 6839811.66,
+    "holding_value": 122129250.0,
+    "total_assets": 168752261.66,
+    "unrealized_pnl": 1912450.0,
+    "total_pnl": 8752261.66,
+    "total_return_pct": 5.47
   },
   "positions": [
     {
@@ -25,12 +25,12 @@
       "entered_at": "2026-11-10T09:24:11.509740+09:00",
       "entry_catalyst": "サンフロンティア (8934) 2027年３月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 1.01,
+      "unrealized_pct": 1.45,
       "qty": 1400.0,
       "avg_cost": 2282.0,
-      "last_price": 2305.0,
-      "market_value": 3227000.0,
-      "unrealized_pnl": 32200.0
+      "last_price": 2315.0,
+      "market_value": 3241000.0,
+      "unrealized_pnl": 46200.0
     },
     {
       "ticker": "JP.5076",
@@ -39,12 +39,12 @@
       "entered_at": "2026-12-11T09:26:47.808293+09:00",
       "entry_catalyst": "インフロニア・ホールディングス株式会社の子会社（前田道路株式会社）によるスバル興業株式会社（証券コード9632）に対する公開買付けの開始に関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 1.31,
+      "unrealized_pct": 3.21,
       "qty": 3600.0,
       "avg_cost": 2292.0,
-      "last_price": 2322.0,
-      "market_value": 8359200.0,
-      "unrealized_pnl": 108000.0
+      "last_price": 2365.5,
+      "market_value": 8515800.0,
+      "unrealized_pnl": 264600.0
     },
     {
       "ticker": "JP.2229",
@@ -53,26 +53,12 @@
       "entered_at": "2026-12-11T09:26:53.000595+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が カルビー株式会社（JP.2229）の大量保有報告を提出 保有割合 9.22%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": -1.19,
+      "unrealized_pct": -1.63,
       "qty": 4900.0,
       "avg_cost": 3434.0,
-      "last_price": 3393.0,
-      "market_value": 16625700.0,
-      "unrealized_pnl": -200900.0
-    },
-    {
-      "ticker": "JP.8070",
-      "company_name": "東京産業",
-      "sector": "Industrials",
-      "entered_at": "2026-12-15T09:27:31.137700+09:00",
-      "entry_catalyst": "西華産業株式会社 が 東京産業株式会社（JP.8070）の大量保有報告を提出 保有割合 19.26%",
-      "hold_rationale": "official filing: edinet",
-      "unrealized_pct": -1.11,
-      "qty": 13200.0,
-      "avg_cost": 1266.0,
-      "last_price": 1252.0,
-      "market_value": 16526400.0,
-      "unrealized_pnl": -184800.0
+      "last_price": 3378.0,
+      "market_value": 16552200.0,
+      "unrealized_pnl": -274400.0
     },
     {
       "ticker": "JP.256A",
@@ -81,12 +67,12 @@
       "entered_at": "2026-12-16T09:27:21.787831+09:00",
       "entry_catalyst": "アセット・バリュー・インベスターズ・リミテッド が 飛島ホールディングス株式会社（JP.256A）の大量保有報告を提出 保有割合 7.36%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 1.08,
+      "unrealized_pct": 1.16,
       "qty": 6400.0,
       "avg_cost": 2586.0,
-      "last_price": 2614.0,
-      "market_value": 16729600.0,
-      "unrealized_pnl": 179200.0
+      "last_price": 2616.0,
+      "market_value": 16742400.0,
+      "unrealized_pnl": 192000.0
     },
     {
       "ticker": "JP.4258",
@@ -95,12 +81,12 @@
       "entered_at": "2026-12-16T09:28:08.912237+09:00",
       "entry_catalyst": "公開買付けへの応募及び特別利益の計上見込みに関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 9.66,
-      "qty": 2000.0,
+      "unrealized_pct": 17.69,
+      "qty": 1400.0,
       "avg_cost": 7970.0,
-      "last_price": 8740.0,
-      "market_value": 17480000.0,
-      "unrealized_pnl": 1540000.0
+      "last_price": 9380.0,
+      "market_value": 13132000.0,
+      "unrealized_pnl": 1974000.0
     },
     {
       "ticker": "JP.7912",
@@ -109,12 +95,12 @@
       "entered_at": "2026-12-16T09:28:17.678797+09:00",
       "entry_catalyst": "大日印(7912) 連結子会社（株式会社インテリジェント ウェイブ）株式に対する公開買付けに係る契約締結及び特別利益の計上（見込み）について",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 3.01,
+      "unrealized_pct": 4.3,
       "qty": 2200.0,
       "avg_cost": 2558.0,
-      "last_price": 2635.0,
-      "market_value": 5797000.0,
-      "unrealized_pnl": 169400.0
+      "last_price": 2668.0,
+      "market_value": 5869600.0,
+      "unrealized_pnl": 242000.0
     },
     {
       "ticker": "JP.2871",
@@ -123,12 +109,68 @@
       "entered_at": "2026-12-17T09:27:16.998043+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が 株式会社ニチレイ（JP.2871）の大量保有報告を提出 保有割合 9.41%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": -1.17,
-      "qty": 7100.0,
+      "unrealized_pct": -2.79,
+      "qty": 3500.0,
       "avg_cost": 2348.0,
-      "last_price": 2320.5,
-      "market_value": 16475550.0,
-      "unrealized_pnl": -195250.0
+      "last_price": 2282.5,
+      "market_value": 7988750.0,
+      "unrealized_pnl": -229250.0
+    },
+    {
+      "ticker": "JP.2602",
+      "company_name": "日清オイリオグループ",
+      "sector": "Consumer Defensive",
+      "entered_at": "2026-12-21T09:21:35.561608+09:00",
+      "entry_catalyst": "イタリアにおける子会社の増資（連結子会社化・特定子会社化）および食用油脂加工工場の新設に関するお知らせ",
+      "hold_rationale": "official filing: tdnet",
+      "unrealized_pct": -2.38,
+      "qty": 8000.0,
+      "avg_cost": 2099.0,
+      "last_price": 2049.0,
+      "market_value": 16392000.0,
+      "unrealized_pnl": -400000.0
+    },
+    {
+      "ticker": "JP.2461",
+      "company_name": "ファンコミュニケーションズ",
+      "sector": "Communication Services",
+      "entered_at": "2026-12-21T09:21:43.814441+09:00",
+      "entry_catalyst": "株式会社Wacworks及び株式会社Qハックジャパンの株式取得（子会社化）に関するお知らせ",
+      "hold_rationale": "official filing: tdnet",
+      "unrealized_pct": -0.3,
+      "qty": 25000.0,
+      "avg_cost": 337.0,
+      "last_price": 336.0,
+      "market_value": 8400000.0,
+      "unrealized_pnl": -25000.0
+    },
+    {
+      "ticker": "JP.8411",
+      "company_name": "みずほフィナンシャルグループ",
+      "sector": "Financial Services",
+      "entered_at": "2026-12-21T09:21:50.642759+09:00",
+      "entry_catalyst": "2027年3月期中間決算短信〔米国会計基準〕(連結）",
+      "hold_rationale": "official filing: tdnet",
+      "unrealized_pct": 0.34,
+      "qty": 1100.0,
+      "avg_cost": 7552.0,
+      "last_price": 7578.0,
+      "market_value": 8335800.0,
+      "unrealized_pnl": 28600.0
+    },
+    {
+      "ticker": "JP.1435",
+      "company_name": "(株)ｒｏｂｏｔ　ｈｏｍｅ",
+      "sector": "Real Estate",
+      "entered_at": "2026-12-21T09:27:03.524780+09:00",
+      "entry_catalyst": "配当予想の修正（増配）のお知らせ",
+      "hold_rationale": "official filing: tdnet",
+      "unrealized_pct": 0.56,
+      "qty": 93700.0,
+      "avg_cost": 180.0,
+      "last_price": 181.0,
+      "market_value": 16959700.0,
+      "unrealized_pnl": 93700.0
     }
   ],
   "equity_curve": [
@@ -1030,10 +1072,17 @@
     },
     {
       "date": "2026-12-18",
-      "index": 101.6704,
-      "total_assets": 167836711.66,
+      "index": 101.4886,
+      "total_assets": 167536611.66,
       "realized_pnl": 6200211.66,
-      "unrealized_pnl": 1636500.0
+      "unrealized_pnl": 1336400.0
+    },
+    {
+      "date": "2026-12-21",
+      "index": 102.1691,
+      "total_assets": 168660111.66,
+      "realized_pnl": 6839811.66,
+      "unrealized_pnl": 1820300.0
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1559,10 +1608,14 @@
         },
         {
           "date": "2026-12-18",
-          "index": 90.2185
+          "index": 90.3607
+        },
+        {
+          "date": "2026-12-21",
+          "index": 91.3752
         }
       ],
-      "period_return_pct": -9.78,
+      "period_return_pct": -8.62,
       "filled_dates": []
     },
     {
@@ -2086,23 +2139,27 @@
         },
         {
           "date": "2026-12-18",
-          "index": 95.5632
+          "index": 97.3626
+        },
+        {
+          "date": "2026-12-21",
+          "index": 97.485
         }
       ],
-      "period_return_pct": -4.44,
+      "period_return_pct": -2.52,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
         "2026-11-26",
-        "2026-12-18"
+        "2026-12-21"
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 160.818,
-      "fx_rate_last_date": "2026-12-18"
+      "fx_rate_last": 161.699,
+      "fx_rate_last_date": "2026-12-21"
     }
   ],
-  "invested_ratio_pct": 60.38,
+  "invested_ratio_pct": 72.37,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
@@ -2112,74 +2169,74 @@
   },
   "recent_trades": [
     {
+      "time": "2026-12-21T09:27:03+09:00",
+      "ticker": "JP.1435",
+      "side": "BUY",
+      "qty": 93700.0,
+      "price": 180.0
+    },
+    {
+      "time": "2026-12-21T09:24:58+09:00",
+      "ticker": "JP.2871",
+      "side": "SELL",
+      "qty": 3600.0,
+      "price": 2295.0
+    },
+    {
+      "time": "2026-12-21T09:23:24+09:00",
+      "ticker": "JP.4258",
+      "side": "SELL",
+      "qty": 600.0,
+      "price": 9200.0
+    },
+    {
+      "time": "2026-12-21T09:22:15+09:00",
+      "ticker": "JP.8411",
+      "side": "SELL",
+      "qty": 1100.0,
+      "price": 7552.0
+    },
+    {
+      "time": "2026-12-21T09:22:13+09:00",
+      "ticker": "JP.2461",
+      "side": "SELL",
+      "qty": 25000.0,
+      "price": 337.0
+    },
+    {
+      "time": "2026-12-21T09:21:50+09:00",
+      "ticker": "JP.8411",
+      "side": "BUY",
+      "qty": 2200.0,
+      "price": 7552.0
+    },
+    {
+      "time": "2026-12-21T09:21:43+09:00",
+      "ticker": "JP.2461",
+      "side": "BUY",
+      "qty": 50000.0,
+      "price": 337.0
+    },
+    {
+      "time": "2026-12-21T09:21:35+09:00",
+      "ticker": "JP.2602",
+      "side": "BUY",
+      "qty": 8000.0,
+      "price": 2099.0
+    },
+    {
+      "time": "2026-12-21T09:16:46+09:00",
+      "ticker": "JP.8070",
+      "side": "SELL",
+      "qty": 13200.0,
+      "price": 1273.0
+    },
+    {
       "time": "2026-12-18T12:46:17+09:00",
       "ticker": "JP.5602",
       "side": "SELL",
       "qty": 5900.0,
       "price": 1426.0
-    },
-    {
-      "time": "2026-12-18T10:15:59+09:00",
-      "ticker": "JP.1939",
-      "side": "SELL",
-      "qty": 6600.0,
-      "price": 2561.0
-    },
-    {
-      "time": "2026-12-18T09:54:54+09:00",
-      "ticker": "JP.2001",
-      "side": "SELL",
-      "qty": 2000.0,
-      "price": 2942.0
-    },
-    {
-      "time": "2026-12-18T09:34:38+09:00",
-      "ticker": "JP.7912",
-      "side": "SELL",
-      "qty": 1000.0,
-      "price": 2660.0
-    },
-    {
-      "time": "2026-12-18T09:24:29+09:00",
-      "ticker": "JP.2001",
-      "side": "SELL",
-      "qty": 2000.0,
-      "price": 2949.0
-    },
-    {
-      "time": "2026-12-17T09:46:11+09:00",
-      "ticker": "JP.3911",
-      "side": "SELL",
-      "qty": 43700.0,
-      "price": 192.0
-    },
-    {
-      "time": "2026-12-17T09:27:16+09:00",
-      "ticker": "JP.2871",
-      "side": "BUY",
-      "qty": 7100.0,
-      "price": 2348.0
-    },
-    {
-      "time": "2026-12-17T09:00:02+09:00",
-      "ticker": "JP.3626",
-      "side": "SELL",
-      "qty": 1900.0,
-      "price": 4271.0
-    },
-    {
-      "time": "2026-12-16T11:03:30+09:00",
-      "ticker": "JP.3449",
-      "side": "SELL",
-      "qty": 400.0,
-      "price": 3035.0
-    },
-    {
-      "time": "2026-12-16T10:41:53+09:00",
-      "ticker": "JP.3626",
-      "side": "SELL",
-      "qty": 1900.0,
-      "price": 4263.0
     }
   ],
   "notes": []
