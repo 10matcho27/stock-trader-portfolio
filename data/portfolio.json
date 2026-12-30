@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:35:02.440295+09:00",
+  "generated_at": "2026-12-30T15:35:05.415317+09:00",
   "detail_level": "full",
   "market": "JP",
   "source": "runtime_api",
@@ -11,11 +11,11 @@
     "initial_cash": 160000000.0,
     "cash": 56378911.66,
     "realized_pnl": 9093711.66,
-    "holding_value": 115247500.0,
-    "total_assets": 171626411.66,
-    "unrealized_pnl": 2532700.0,
-    "total_pnl": 11626411.66,
-    "total_return_pct": 7.27
+    "holding_value": 114502300.0,
+    "total_assets": 170881211.66,
+    "unrealized_pnl": 1787500.0,
+    "total_pnl": 10881211.66,
+    "total_return_pct": 6.8
   },
   "positions": [
     {
@@ -25,12 +25,12 @@
       "entered_at": "2026-12-11T09:26:53.000595+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が カルビー株式会社（JP.2229）の大量保有報告を提出 保有割合 9.22%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 1.86,
+      "unrealized_pct": 1.08,
       "qty": 4900.0,
       "avg_cost": 3434.0,
-      "last_price": 3498.0,
-      "market_value": 17140200.0,
-      "unrealized_pnl": 313600.0
+      "last_price": 3471.0,
+      "market_value": 17007900.0,
+      "unrealized_pnl": 181300.0
     },
     {
       "ticker": "JP.7912",
@@ -39,12 +39,12 @@
       "entered_at": "2026-12-16T09:28:17.678797+09:00",
       "entry_catalyst": "大日印(7912) 連結子会社（株式会社インテリジェント ウェイブ）株式に対する公開買付けに係る契約締結及び特別利益の計上（見込み）について",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 5.51,
+      "unrealized_pct": 5.71,
       "qty": 2200.0,
       "avg_cost": 2558.0,
-      "last_price": 2699.0,
-      "market_value": 5937800.0,
-      "unrealized_pnl": 310200.0
+      "last_price": 2704.0,
+      "market_value": 5948800.0,
+      "unrealized_pnl": 321200.0
     },
     {
       "ticker": "JP.1435",
@@ -67,12 +67,12 @@
       "entered_at": "2026-12-24T09:26:59.640999+09:00",
       "entry_catalyst": "通期連結業績予想の修正（上方修正）に関するお知らせ",
       "hold_rationale": "official filing: tdnet",
-      "unrealized_pct": 7.05,
+      "unrealized_pct": 5.44,
       "qty": 5000.0,
       "avg_cost": 1121.0,
-      "last_price": 1200.0,
-      "market_value": 6000000.0,
-      "unrealized_pnl": 395000.0
+      "last_price": 1182.0,
+      "market_value": 5910000.0,
+      "unrealized_pnl": 305000.0
     },
     {
       "ticker": "JP.4095",
@@ -81,12 +81,12 @@
       "entered_at": "2026-12-25T09:26:22.460111+09:00",
       "entry_catalyst": "株式会社ストラテジックキャピタル が 日本パーカライジング株式会社（JP.4095）の大量保有報告を提出 保有割合 5.03%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 2.2,
+      "unrealized_pct": 1.65,
       "qty": 9300.0,
       "avg_cost": 1820.0,
-      "last_price": 1860.0,
-      "market_value": 17298000.0,
-      "unrealized_pnl": 372000.0
+      "last_price": 1850.0,
+      "market_value": 17205000.0,
+      "unrealized_pnl": 279000.0
     },
     {
       "ticker": "JP.6250",
@@ -109,12 +109,12 @@
       "entered_at": "2026-12-28T09:23:04.573916+09:00",
       "entry_catalyst": "鹿島(1812) 株式会社不動テトラ株式（証券コード：1813）に対する公開買付けの開始に関するお知らせ",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 2.28,
+      "unrealized_pct": 1.44,
       "qty": 3400.0,
       "avg_cost": 5005.0,
-      "last_price": 5119.0,
-      "market_value": 17404600.0,
-      "unrealized_pnl": 387600.0
+      "last_price": 5077.0,
+      "market_value": 17261800.0,
+      "unrealized_pnl": 244800.0
     },
     {
       "ticker": "JP.3050",
@@ -123,12 +123,12 @@
       "entered_at": "2026-12-29T09:27:37.117548+09:00",
       "entry_catalyst": "Ｏａｓｉｓ　Ｍａｎａｇｅｍｅｎｔ　Ｃｏｍｐａｎｙ　Ｌｔｄ． が ＤＣＭホールディングス株式会社（JP.3050）の大量保有報告を提出 保有割合 5.01%",
       "hold_rationale": "official filing: edinet",
-      "unrealized_pct": 2.54,
+      "unrealized_pct": 1.89,
       "qty": 10000.0,
       "avg_cost": 1695.0,
-      "last_price": 1738.0,
-      "market_value": 17380000.0,
-      "unrealized_pnl": 430000.0
+      "last_price": 1727.0,
+      "market_value": 17270000.0,
+      "unrealized_pnl": 320000.0
     },
     {
       "ticker": "JP.3205",
@@ -137,12 +137,12 @@
       "entered_at": "2026-12-29T12:54:42.013014+09:00",
       "entry_catalyst": "ダイドーリミテッドが「#FR2」の運営会社を約79億円で買収 「ニューヨーカー（NEWYORKER）」や「ブルックス ブラザーズ（Brooks Brothers）」などを展開するダイドーリミテッドは12月28日、ストリートブランド「#FR2（エフアールツー）」を展開するせーのと、関連会社のピーマンを傘下に収めると発表した。せーのとピーマンの全株式を保有するドルフィン・バリュー・[&#8230;]",
       "hold_rationale": "fundamental catalyst: mna",
-      "unrealized_pct": 1.35,
+      "unrealized_pct": 0.25,
       "qty": 20900.0,
       "avg_cost": 814.0,
-      "last_price": 825.0,
-      "market_value": 17242500.0,
-      "unrealized_pnl": 229900.0
+      "last_price": 816.0,
+      "market_value": 17054400.0,
+      "unrealized_pnl": 41800.0
     }
   ],
   "equity_curve": [
@@ -1100,10 +1100,10 @@
     },
     {
       "date": "2026-12-30",
-      "index": 103.8833,
-      "total_assets": 171489811.66,
+      "index": 103.5693,
+      "total_assets": 170971511.66,
       "realized_pnl": 9093711.66,
-      "unrealized_pnl": 2396100.0
+      "unrealized_pnl": 1877800.0
     }
   ],
   "benchmark_baseline_date": "2026-06-01",
@@ -1661,10 +1661,10 @@
         },
         {
           "date": "2026-12-30",
-          "index": 91.0397
+          "index": 91.1442
         }
       ],
-      "period_return_pct": -8.96,
+      "period_return_pct": -8.86,
       "filled_dates": []
     },
     {
@@ -2220,10 +2220,10 @@
         },
         {
           "date": "2026-12-30",
-          "index": 99.3419
+          "index": 99.1508
         }
       ],
-      "period_return_pct": -0.66,
+      "period_return_pct": -0.85,
       "filled_dates": [
         "2026-07-03",
         "2026-09-07",
@@ -2233,11 +2233,11 @@
       ],
       "quote_currency": "USD",
       "fx_symbol": "USDJPY=X",
-      "fx_rate_last": 162.727,
+      "fx_rate_last": 162.414,
       "fx_rate_last_date": "2026-12-30"
     }
   ],
-  "invested_ratio_pct": 67.15,
+  "invested_ratio_pct": 67.01,
   "ui_defaults": {
     "visible_benchmark_keys": [
       "n225",
